@@ -5,7 +5,7 @@ go 1.26.7
 require (
 	charm.land/bubbles/v2 v2.2.2
 	charm.land/bubbletea/v2 v2.4.2
-	charm.land/glamour/v2 v2.2.0
+	charm.land/glamour/v2 v2.3.0
 	charm.land/lipgloss/v2 v2.1.2
 	charm.land/log/v2 v2.0.1
 	github.com/alecthomas/kong v1.17.0
@@ -20,7 +20,7 @@ require (
 	github.com/bits-and-blooms/bitset v1.30.1 // indirect
 	github.com/charmbracelet/colorprofile v0.4.3 // indirect
 	github.com/charmbracelet/ultraviolet v0.0.0-20261229025949-248a43a2084f // indirect
-	github.com/charmbracelet/x/ansi v0.12.3 // indirect
+	github.com/charmbracelet/x/ansi v0.12.4 // indirect
 	github.com/charmbracelet/x/exp/slice v0.0.0-20250327172914-2fdc97757edf // indirect
 	github.com/charmbracelet/x/term v0.2.2 // indirect
 	github.com/charmbracelet/x/termios v0.1.1 // indirect
